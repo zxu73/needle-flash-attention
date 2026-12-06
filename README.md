@@ -92,6 +92,13 @@ dropouts of `TransformerLayer` still apply.
 | `apps/plot_flash_benchmarks.py` | figures from the benchmark results |
 | `apps/bench_common.py` | timing, peak-memory tracking and result files shared by the benchmarks |
 | `colab_benchmarks.ipynb` | Colab notebook: build, test and benchmark on a GPU, with the figures |
+| `final_report.ipynb` | the final report (Colab): prose, link to the code, and the same experiments, runnable |
+
+The code is submitted as a zip of the tracked files, without the report notebook:
+
+```bash
+git archive --format=zip --prefix=needle-flash-attention/ -o needle-flash-attention.zip HEAD -- . ":(exclude)final_report.ipynb"
+```
 
 ## Build & test
 
